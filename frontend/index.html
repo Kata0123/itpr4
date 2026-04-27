@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieHub — каталог фильмов</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>MovieHub</h1>
+    <h2>Каталог культовых фильмов и киносеансов</h2>
+</header>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="login.html">Авторизация</a>
+    <a href="register.html">Регистрация</a>
+</nav>
+
+<main>
+    <section class="hero">
+        <div class="highlight">
+            <h2>Добро пожаловать в MovieHub</h2>
+            <p>
+                MovieHub — это мини-каталог фильмов, где можно посмотреть популярные картины,
+                узнать краткое описание и перейти к дополнительной информации.
+            </p>
+        </div>
+    </section>
+
+    <section class="catalog">
+        <h2>Популярные фильмы</h2>
+
+        <div class="cards-wrapper">
+
+            <div class="card">
+                <img src="images/1.png" alt="Криминальное чтиво" />
+                <h3>Криминальное чтиво</h3>
+                <p>
+                    Культовая криминальная драма Квентина Тарантино с необычной структурой сюжета
+                    и запоминающимися персонажами.
+                </p>
+                <a href="https://ru.wikipedia.org/wiki/Криминальное_чтиво" target="_blank">
+                    Подробнее
+                </a>
+            </div>
+
+            <div class="card card-dark">
+                <img src="images/2.png" alt="Убить Билла" />
+                <h3>Убить Билла</h3>
+                <p>
+                    Стильный боевик о мести, силе характера и опасном пути главной героини.
+                    Фильм выделяется яркой визуальной подачей.
+                </p>
+                <a href="https://ru.wikipedia.org/wiki/Убить_Билла._Фильм_1" target="_blank">
+                    Подробнее
+                </a>
+            </div>
+
+            <div class="card card-light">
+                <img src="images/3.png" alt="12 разгневанных мужчин" />
+                <h3>12 разгневанных мужчин</h3>
+                <p>
+                    Судебная драма о присяжных, которые обсуждают дело и постепенно меняют
+                    отношение к обвиняемому.
+                </p>
+                <a href="https://ru.wikipedia.org/wiki/12_разгневанных_мужчин_(фильм,_1957)" target="_blank">
+                    Подробнее
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="database-section">
+        <h2>Фильмы из базы данных</h2>
+        <div id="movies-list"></div>
+
+        <h2>Расписание сеансов</h2>
+        <div id="screenings-list"></div>
+    </section>
+
+    <section class="user-panel">
+        <div id="user-info"></div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
